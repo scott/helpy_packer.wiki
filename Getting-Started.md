@@ -1,6 +1,6 @@
 ### Thanks for installing Helpy 2.4!
 
-This guide will help you get set up and running quickly, and maximize the value you get from the one-click instance. When you first visit the droplet, you will be greeting with an onboarding sequence, and have the option to create your master admin user. Even though you are excited to get into the tool, you should at least do this. Explore the following topics to learn more about Helpy and the droplet:
+This guide will help you get set up and running quickly, and maximize the value you get from the one-click instance. When you first visit the droplet, you will be greeted with an onboarding sequence, and have the option to create your master admin user. Even though you are excited to get into the tool, you should at least do this. Explore the following topics to learn more about Helpy and the droplet:
 
 **Administering the Droplet**
 
